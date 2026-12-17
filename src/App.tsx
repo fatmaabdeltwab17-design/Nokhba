@@ -12,6 +12,7 @@ import { ThemeProvider } from './context/ThemeContext';
 import { MainLayout } from './layouts/MainLayout';
 import { AboutPage } from './pages/AboutPage';
 import { BookVisitPage } from './pages/BookVisitPage';
+import { ConciergePage } from './pages/ConciergePage';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
 import { MarquesPage } from './pages/MarquesPage';
@@ -33,6 +34,7 @@ export default function App() {
                   <Route path="/" element={<HomePage />} />
                   <Route path="/showroom" element={<ShowroomPage />} />
                   <Route path="/showroom/:id" element={<VehicleDetailPage />} />
+                  <Route path="/concierge" element={<ConciergePage />} />
                   <Route path="/marques" element={<MarquesPage />} />
                   <Route path="/packages" element={<PackagesPage />} />
                   <Route path="/services" element={<ServicesPage />} />

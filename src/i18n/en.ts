@@ -8,6 +8,7 @@ export const en = {
   nav: {
     home: 'Home',
     showroom: 'Showroom',
+    concierge: 'Concierge',
     marques: 'Marques',
     packages: 'Packages',
     services: 'Services',
@@ -585,4 +586,149 @@ export const en = {
     rights: 'NOKHBAT ALASEMA. Illustrative gallery experience.',
   },
   whatsappFloat: 'WhatsApp Concierge',
+  concierge: {
+    eyebrow: 'NOKHBAT Concierge · Private Advisory',
+    title: 'Personal Automotive Curation',
+    subtitle:
+      'Answer four measured questions regarding budget, silhouette, driving lifestyle, and priorities so our gallery advisor can present the three finest matches from our New Administrative Capital collection.',
+    stepCounter: 'Step {current} of {total}',
+    back: 'Previous Step',
+    next: 'Continue',
+    seeResults: 'Reveal Recommendations',
+    restart: 'New Consultation',
+    refine: 'Adjust Preferences',
+    multiHint: 'Select up to two priorities',
+    steps: {
+      budget: {
+        short: 'Budget',
+        title: 'What investment range suits your acquisition?',
+        description: 'All figures in our showroom are illustrative EGP exhibition valuations.',
+        options: [
+          {
+            id: 'under-5m',
+            title: 'Up to EGP 5,000,000',
+            detail: 'Electrified grand-touring hatchbacks and luxury multi-passenger SUVs.',
+          },
+          {
+            id: '5m-12.5m',
+            title: 'EGP 5,000,000 – 12,500,000',
+            detail: 'Executive flagship saloons and refined performance four-door coupes.',
+          },
+          {
+            id: 'above-12.5m',
+            title: 'Above EGP 12,500,000',
+            detail: 'Sovereign long-wheelbase flagships, V8 hybrids, and bespoke ateliers.',
+          },
+          {
+            id: 'flexible',
+            title: 'Flexible Budget',
+            detail: 'Recommend the ideal vehicle regardless of price tier.',
+          },
+        ],
+      },
+      bodyType: {
+        short: 'Silhouette',
+        title: 'Which architectural silhouette appeals most to you?',
+        description: 'Choose your preferred body style or remain open to curator recommendations.',
+        options: [
+          {
+            id: 'SUV',
+            title: 'Luxury SUV',
+            detail: 'Elevated commanding visibility, serene ride height, and generous cabin volume.',
+          },
+          {
+            id: 'Sedan',
+            title: 'Executive Sedan',
+            detail: 'Classic three-box balance, acoustic isolation, and rear-seat sanctuary.',
+          },
+          {
+            id: 'Coupe',
+            title: 'Four-Door Coupe',
+            detail: 'Sculpted low roofline uniting grand-touring elegance with dynamic agility.',
+          },
+          {
+            id: 'Hatchback',
+            title: 'Electric Hatchback',
+            detail: 'Compact urban maneuverability with zero-emission instant smoothness.',
+          },
+          {
+            id: 'any',
+            title: 'Open to Advisor Suggestion',
+            detail: 'Evaluate all silhouettes in the showroom based on your usage and priorities.',
+          },
+        ],
+      },
+      usage: {
+        short: 'Usage',
+        title: 'How will the vehicle primarily serve you?',
+        description: 'Each model in our collection is curated around distinct driving rhythms.',
+        options: [
+          {
+            id: 'family',
+            title: 'Family & Multi-Passenger Travel',
+            detail: 'Generous rear space, serene suspension, and effortless entry for loved ones.',
+          },
+          {
+            id: 'personal',
+            title: 'Personal Daily & Grand Touring',
+            detail: 'Engaging poise, agile city handling, and rewarding weekend escapes.',
+          },
+          {
+            id: 'business',
+            title: 'Executive & Chauffeur Presence',
+            detail: 'Long-wheelbase prestige, soundproof rear lounges, and dignified arrival.',
+          },
+        ],
+      },
+      priorities: {
+        short: 'Priorities',
+        title: 'Which qualities matter most behind the wheel?',
+        description: 'Select one or two defining qualities to refine your final ranking.',
+        options: [
+          {
+            id: 'luxury',
+            title: 'Bespoke Luxury',
+            detail: 'Artisanal leatherwork, acoustic glass, and signature flagship presence.',
+          },
+          {
+            id: 'performance',
+            title: 'Dynamic Performance',
+            detail: 'Effortless horsepower reserves and poised chassis responsiveness.',
+          },
+          {
+            id: 'comfort',
+            title: 'Serene Comfort & Easy-Drive',
+            detail: 'Air suspension, massage seating, auto-park, and light steering.',
+          },
+          {
+            id: 'technology',
+            title: 'Electrified Technology',
+            detail: 'Hybrid or full-electric drivetrains and intuitive smart driver assistance.',
+          },
+          {
+            id: 'value',
+            title: 'Ownership Value',
+            detail: 'Compelling feature richness and efficiency relative to exhibition valuation.',
+          },
+        ],
+      },
+    },
+    results: {
+      eyebrow: 'Curated For Your Profile',
+      title: 'Your Three Bespoke Matches',
+      subtitle: 'Ranked directly from our twelve-vehicle exhibition inventory in the New Administrative Capital.',
+      matchLabel: 'Alignment',
+      exactBadge: 'Exact Criteria Match',
+      closestBadge: 'Closest Showroom Match',
+      rankLabels: {
+        1: '01 · Primary Recommendation',
+        2: '02 · Distinguished Match',
+        3: '03 · Curated Alternative',
+      },
+      reasonsTitle: 'Why our advisor selected this vehicle',
+      viewDetails: 'View Details',
+      bookPrivateViewing: 'Book Private Viewing',
+      exploreAll: 'Browse Full Showroom',
+    },
+  },
 } as const;

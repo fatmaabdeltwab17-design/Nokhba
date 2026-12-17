@@ -19,6 +19,7 @@ export function Footer() {
   const quickLinks = [
     { to: '/', label: t.nav.home },
     { to: '/showroom', label: t.nav.showroom },
+    { to: '/concierge', label: t.nav.concierge },
     { to: '/marques', label: t.nav.marques },
     { to: '/packages', label: t.nav.packages },
     { to: '/services', label: t.nav.services },

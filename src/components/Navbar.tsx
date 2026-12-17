@@ -37,6 +37,7 @@ export function Navbar() {
   const navItems = [
     { to: '/', label: t.nav.home, end: true },
     { to: '/showroom', label: t.nav.showroom },
+    { to: '/concierge', label: t.nav.concierge },
     { to: '/marques', label: t.nav.marques },
     { to: '/packages', label: t.nav.packages },
     { to: '/services', label: t.nav.services },
@@ -68,7 +69,7 @@ export function Navbar() {
           {/* Zone 2: Desktop Navigation Links */}
           <nav
             aria-label="Primary Navigation"
-            className="hidden xl:flex items-center gap-6 2xl:gap-8"
+            className="hidden xl:flex items-center gap-4 2xl:gap-7"
           >
             {navItems.map((item) => (
               <NavLink
