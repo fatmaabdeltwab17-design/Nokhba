@@ -1,0 +1,289 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   NOKHBAT ALASEMA — Brand Design System
+   Brand Palette:
+   - Burgundy:       #4A1525 (Primary brand color)
+   - Charcoal:       #2E3136 (Secondary brand color & dark surface derivation)
+   - Cream:          #F6F2E9 (Day Salon light background)
+   - Champagne Gold: #C8A464 (Fine accents & architectural hairlines)
+   ========================================================================== */
+
+:root {
+  --brand-burgundy: #4A1525;
+  --brand-burgundy-deep: #2B0B15;
+  --brand-burgundy-soft: #5D1B2F;
+  --brand-charcoal: #2E3136;
+  --brand-cream: #F6F2E9;
+  --brand-gold: #C8A464;
+  --brand-gold-muted: rgba(200, 164, 100, 0.32);
+
+  /* Light Mode — Day Salon (Warm Cream Marble, Soft Architectural Light) */
+  --surface-canvas: #F6F2E9;
+  --surface-elevated: #FBF9F4;
+  --surface-subtle: #ECE6D8;
+  --surface-card: #FBF9F4;
+  --surface-glass: rgba(246, 242, 233, 0.86);
+  --text-primary: #1F2226;
+  --text-secondary: #43474E;
+  --text-muted: #686D76;
+  --border-hairline: rgba(74, 21, 37, 0.14);
+  --border-gold: rgba(200, 164, 100, 0.42);
+  --shadow-architectural: 0 22px 48px -18px rgba(46, 49, 54, 0.14);
+
+  /* Typography */
+  --font-en-display: 'Cormorant Garamond', Georgia, serif;
+  --font-en-ui: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-en-body: 'Inter', system-ui, sans-serif;
+  --font-ar-display: 'Noto Kufi Arabic', system-ui, sans-serif;
+  --font-ar-body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  font-size: 17px;
+}
+
+.dark {
+  /* Dark Mode — Night Showroom (Deep Charcoal + Dark Burgundy Architectural Mixes) */
+  --surface-canvas: #16181B;
+  --surface-elevated: #1E2125;
+  --surface-subtle: #25282D;
+  --surface-card: #1B1D21;
+  --surface-glass: rgba(22, 24, 27, 0.84);
+  --text-primary: #F6F2E9;
+  --text-secondary: #D4CFC4;
+  --text-muted: #9A968E;
+  --border-hairline: rgba(200, 164, 100, 0.22);
+  --border-gold: rgba(200, 164, 100, 0.38);
+  --shadow-architectural: 0 28px 60px -20px rgba(0, 0, 0, 0.65);
+}
+
+html.text-scale-lg {
+  font-size: 19.5px;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+}
+
+body {
+  margin: 0;
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 450ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html[dir='ltr'] body {
+  font-family: var(--font-en-body);
+}
+
+html[dir='rtl'] body {
+  font-family: var(--font-ar-body);
+}
+
+.font-display {
+  font-family: var(--font-en-display);
+}
+
+html[dir='rtl'] .font-display {
+  font-family: var(--font-ar-display);
+}
+
+.font-ui {
+  font-family: var(--font-en-ui);
+}
+
+html[dir='rtl'] .font-ui {
+  font-family: var(--font-ar-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Balanced Display Headlines */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--surface-canvas);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 100, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 164, 100, 0.6);
+}
+
+/* Elegant Button Shimmer */
+@keyframes shimmer-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.btn-luxury-primary {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--brand-burgundy);
+  color: var(--brand-cream);
+  border: 1px solid rgba(200, 164, 100, 0.28);
+  border-radius: 10px;
+  transition: border-color 400ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 400ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-luxury-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(200, 164, 100, 0.22),
+    transparent
+  );
+  transform: translateX(-130%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.btn-luxury-primary:hover {
+  background-color: var(--brand-burgundy-soft);
+  border-color: var(--brand-gold);
+}
+
+.btn-luxury-primary:hover::after {
+  animation: shimmer-sweep 850ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-luxury-secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--brand-gold);
+  border-radius: 10px;
+  transition: background-color 400ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 400ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-luxury-secondary:hover {
+  background-color: rgba(200, 164, 100, 0.14);
+}
+
+/* Animated Underline */
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  inset-inline-start: 0;
+  width: 100%;
+  height: 1px;
+  background-color: var(--brand-gold);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nav-underline:hover::after,
+.nav-underline[data-active='true']::after {
+  transform: scaleX(1);
+}
+
+/* Gallery Reveal Motion */
+@keyframes gallery-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-section {
+  animation: gallery-fade-up 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Touch Spotlight Autonomous Drift */
+@keyframes spotlight-drift {
+  0%, 100% {
+    transform: translate(-12%, -4%);
+  }
+  50% {
+    transform: translate(12%, 4%);
+  }
+}
+
+.spotlight-drift-auto {
+  animation: spotlight-drift 11s ease-in-out infinite;
+}
+
+/* Focus Accessibility */
+:focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 3px;
+}
+
+/* Range Input Styling */
+input[type='range'].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: rgba(200, 164, 100, 0.35);
+  border-radius: 9999px;
+}
+
+input[type='range'].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--brand-gold);
+  border: 2px solid var(--brand-burgundy);
+  cursor: pointer;
+}
+
+input[type='range'].gold-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--brand-gold);
+  border: 2px solid var(--brand-burgundy);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

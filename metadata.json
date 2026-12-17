@@ -1,0 +1,6 @@
+{
+  "name": "NOKHBAT ALASEMA — نخبة العاصمة",
+  "description": "Private luxury automotive gallery in the New Administrative Capital, Cairo, Egypt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
